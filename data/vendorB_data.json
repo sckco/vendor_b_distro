@@ -1,0 +1,32 @@
+[
+  {
+    "sku": "NIKE-TEE-001",
+    "productName": "Nike Sportswear Tee",
+    "price": 350000,
+    "isAvailable": true
+  },
+  {
+    "sku": "ADIDAS-TEE-002",
+    "productName": "Adidas Essentials Logo Tee",
+    "price": 320000,
+    "isAvailable": true
+  },
+  {
+    "sku": "UNIQLO-HOODIE-003",
+    "productName": "UNIQLO Dry Stretch Hoodie",
+    "price": 499000,
+    "isAvailable": false
+  },
+  {
+    "sku": "ZARA-JACKET-004",
+    "productName": "ZARA Lightweight Jacket",
+    "price": 899000,
+    "isAvailable": true
+  },
+  {
+    "sku": "H&M-SHIRT-005",
+    "productName": "H&M Oxford Shirt",
+    "price": 279000,
+    "isAvailable": false
+  }
+]
